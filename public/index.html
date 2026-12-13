@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Трекер задач</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Трекер задач</h1>
+    <strong id="network"></strong>
+    <span>В очереди на отправку: <b id="queue">0</b></span>
+    <button id="sync">Синхронизировать сейчас</button>
+  </header>
+  <main>
+    <form id="form">
+      <input id="title" placeholder="Новая задача" aria-label="Новая задача" required>
+      <select id="priority" aria-label="Приоритет">
+        <option value="low">Низкий</option>
+        <option value="medium" selected>Средний</option>
+        <option value="high">Высокий</option>
+      </select>
+      <button>Добавить</button>
+    </form>
+    <p id="empty">Задач пока нет. Добавьте первую.</p>
+    <ul id="list"></ul>
+    <h2>Лог синхронизации</h2>
+    <ul id="log"></ul>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

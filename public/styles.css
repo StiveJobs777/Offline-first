@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { max-width: 44rem; margin: 0 auto; padding: 1rem; }
+header, form, #list li { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+header h1 { flex: 1 1 100%; margin: 0; }
+input, select, button { font: inherit; padding: .4rem .6rem; }
+#title { flex: 1; min-width: 12rem; }
+ul { list-style: none; padding: 0; }
+#list li { padding: .6rem; border-bottom: 1px solid #8885; border-left: 4px solid #888; }
+#list li.high { border-left-color: #d33; }
+#list li.medium { border-left-color: #c90; }
+.title { flex: 1; overflow-wrap: anywhere; }
+.done .title { text-decoration: line-through; opacity: .6; }
+.badge { font-size: .85rem; padding: .15rem .5rem; border-radius: 1rem; color: #fff; }
+.synced { background: #276b3a; }
+.pending { background: #9a5b00; }
+.online { color: #2a8a48; }
+.offline { color: #d33; }
+#log { font-size: .9rem; max-height: 10rem; overflow: auto; }
